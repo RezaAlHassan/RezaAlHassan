@@ -1,8 +1,11 @@
 design <> ai <> product
-<br>
+<br><br>
 I use :
+<br>
 C++ and python for problem solving and coding challanges
+<br>
 SQL and PHP with Laravel for large backend projects
+<br>
 AI assisted Reactjs + Node.js projects for product related work or protoypes, with HTML, CSS, Javascript 
 
 
